@@ -1,0 +1,282 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #fefefe;
+  color: #222;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  position: sticky;
+  top: 0;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  z-index: 10;
+}
+
+.logo h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.5rem;
+  color: #222;
+}
+
+nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #222;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a.active,
+nav a:hover {
+  color: #bfa05a;
+}
+
+/* HERO SECTION */
+.hero {
+  height: 100vh;
+  background-image: url('hero2.jpeg'); 
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  justify-content: center;   
+  align-items: center;       
+  text-align: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.3);
+}
+
+.hero-text {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;   
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 100%;
+  padding: 0 20px;           
+}
+/* HERO HEADING */
+.hero-text h2 {
+    font-family: 'Cormorant Garamond', serif; 
+    font-size: 3.5rem;                        
+    color: black;                            
+    text-transform: capitalize;            
+    letter-spacing: 1px;                      
+    line-height: 1.2;
+    margin-bottom: 15px;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.5); 
+}
+
+/* HERO SUBTITLE */
+.hero-text p {
+    font-family: 'Roboto', sans-serif;       
+    font-size: 1.5rem;                        
+    color: #ffffff;                            
+    letter-spacing: 1px;                       
+    margin-top: 0;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.5); 
+}
+
+
+/* INTRO & ABOUT SECTIONS */
+.intro, .about-text {
+  width: 80%;
+  max-width: 800px;
+  margin: 60px auto;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  text-align: center;        /* center the text */
+}
+
+
+/* SECTION TITLES */
+.section-title {
+  text-align: center;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.5rem;
+  margin: 60px 0 30px;
+}
+
+/* GALLERY GRID - 3 images per row */
+.gallery-grid {
+    width: 90%;
+    max-width: 1200px;
+    margin: 50px auto;
+}
+
+.gallery-row {
+    display: flex;
+    justify-content: space-between; /* space between images */
+    margin-bottom: 20px;            
+}
+
+.gallery-row img {
+    width: 32%;                      /* 3 images fit in one row with spacing */
+    border-radius: 6px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+    object-fit: cover;               
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.gallery-row img:hover {
+    transform: scale(1.03);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .gallery-row {
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+    .gallery-row img {
+        width: 48%;   /* 2 per row on tablets */
+        margin-bottom: 10px;
+    }
+}
+
+@media (max-width: 600px) {
+    .gallery-row img {
+        width: 100%;  
+        margin-bottom: 10px;
+    }
+}
+
+
+/* CONTACT FORM */
+.contact-form {
+  width: 80%;
+  max-width: 600px;
+  margin: 40px auto;
+  text-align: center;        /* center form */
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.contact-form button {
+  padding: 12px 20px;
+  background-color: #bfa05a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #a88c47;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;       /* center footer text */
+  padding: 20px;
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 40px;
+}
+
+/* SKILLS SECTION WITH BACKGROUND */
+.skills {
+  background: #f9f7f1; /* soft neutral background */
+  padding: 80px 0;
+}
+
+/* Container inside the section */
+.skills-container {
+  width: 85%;
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.skills-container .section-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  color: #222;
+}
+
+/* Grid layout for skill boxes */
+.skills-grid {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+/* Individual skill box */
+.skill-box {
+  flex: 1 1 300px;
+  background-color: #ffffff; /* cards stay white on soft background */
+  padding: 30px 25px;
+  border-radius: 12px;
+  border-left: 4px solid #bfa05a; /* gold accent line */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.skill-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+}
+
+/* Skill heading */
+.skill-box h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+  color: #222;
+}
+
+/* Skill description */
+.skill-box p {
+  font-family: 'Roboto', sans-serif;
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.6;
+  margin-top: 10px;
+}
+
+/* Responsive layout for tablets and mobiles */
+@media (max-width: 900px) {
+  .skills-grid {
+    flex-direction: column;
+    gap: 25px;
+  }
+}
+
+@media (max-width: 500px) {
+  .skill-box {
+    padding: 25px 20px;
+  }
+}
